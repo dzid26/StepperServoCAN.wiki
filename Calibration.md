@@ -4,4 +4,4 @@ Two-pass calibration with overrun and averaging to eliminate direction magnetic 
 
 (Blue and red curves practically overlapping)
 
-Run with [readCalibration.py](../blob/StepperServoCAN/firmware/test/readCalibration.py)
+Run with [readCalibration.py](https://github.com/dzid26/StepperServoCAN/blob/main/firmware/test/readCalibration.py)
